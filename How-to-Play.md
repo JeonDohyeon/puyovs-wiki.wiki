@@ -18,3 +18,4 @@
 
 [스킨 적용하기](Apply-Skin)   
 [음악 넣기](Apply-Music)   
+[게임 플레이하기](Play-Game)
